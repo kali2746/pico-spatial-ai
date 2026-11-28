@@ -1,7 +1,7 @@
 # 🌌 Aura Spatial AI — Autonomous Spatial Computing Cockpit
 > **Official Submission for the Build with AI Competition – PICO Space Program**
 > **Track:** Android Track (Kotlin + PICO Spatial SDK v6.2.8 + Jetpack Compose)  
-> **Developer:** IC Neural Systems LLC (Israel Cepero Amador)  
+> **Developer:** API Bank AI / IC Neural Systems  
 > **Target OS:** PICO OS 6 (PICO 4 Ultra / PICO Emulator)  
 
 ---
