@@ -3,6 +3,9 @@
 > **Track:** Android Track (Kotlin + PICO Spatial SDK v6.2.8 + Jetpack Compose)  
 > **Developer:** API Bank AI / IC Neural Systems  
 > **Target OS:** PICO OS 6 (PICO 4 Ultra / PICO Emulator)  
+> **Devpost Project:** [Aura Spatial AI on Devpost](https://devpost.com/software/aura-spatial-ai-pico-os-6-spatial-cockpit)  
+> **Demo Video:** [Watch Official 1080p Demo on YouTube](https://youtu.be/E3RIRuNfyR8)  
+> **Release APK:** [Download app-release.apk v1.0.0](https://github.com/kali2746/pico-spatial-ai/releases/tag/v1.0.0)  
 
 ---
 
